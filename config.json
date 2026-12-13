@@ -1,0 +1,18 @@
+{
+  "username": "Samuelllks",
+  "display_name": "Samuel",
+  "tagline": "Software Developer · Engenharia de qualidade · Dados reais, atualizados automaticamente",
+  "timezone": "America/Fortaleza",
+  "history_months": 12,
+  "featured_repos": 6,
+  "max_commit_pages_per_repo": 30,
+  "include_private_in_aggregates": true,
+  "exclude_repos": ["Samuelllks"],
+  "quality": {
+    "analyze_forks": false,
+    "analyze_archived": false,
+    "ci_runs_window": 30,
+    "sonarcloud_organization": "",
+    "sonarcloud_project_overrides": {}
+  }
+}
